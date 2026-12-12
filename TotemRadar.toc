@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: TotemRadar
+## Notes: Totem range radar: range rings, distance, out-of-range warning and party members inside/outside. /tr
+## Notes-esES: Radar de alcance de tótems: anillos de rango, distancia, aviso al salir del área y miembros del grupo dentro/fuera. /tr
+## Notes-esMX: Radar de alcance de tótems: anillos de rango, distancia, aviso al salir del área y miembros del grupo dentro/fuera. /tr
+## Author: Foreverdev
+## Version: 1.1.0
+## SavedVariables: TotemRadarDB
+## IconTexture: Interface\Icons\Spell_Nature_StoneSkinTotem
+## AddonCompartmentFunc: TotemRadar_OnCompartmentClick
+
+TotemRadar.lua
